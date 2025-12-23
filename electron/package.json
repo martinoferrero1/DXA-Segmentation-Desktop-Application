@@ -1,0 +1,60 @@
+{
+  "name": "spine-segmenter",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "initialize-electron": "node ./scripts/initialize-electron.js",
+    "build-frontend": "node ./scripts/build-frontend.js",
+    "build-backend": "node ./scripts/build-backend.js",
+    "dist": "npm run initialize-electron && npm run build-frontend && npm run build-backend && electron-builder"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^37.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "dependencies": {
+    "tree-kill": "^1.2.2"
+  },
+  "build": {
+    "appId": "com.tuempresa.tuapp",
+    "productName": "SpineSegmenter",
+    "files": [
+      "**/*",
+      "!**/node_modules/*/{test,__tests__,tests}/**",
+      "!**/*.map"
+    ],
+    "extraResources": [
+      {
+        "from": "flask-server/app.exe",
+        "to": "flask-server/app.exe"
+      },
+      {
+        "from": "flask-server/app",
+        "to": "flask-server/app"
+      },
+      {
+        "from": "../frontend/dist",
+        "to": "frontend"
+      }
+    ],
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Utility"
+    },
+    "win": {
+      "forceCodeSigning": false,
+      "target": "nsis"
+    },
+    "mac": {
+      "target": []
+    }
+  }
+}

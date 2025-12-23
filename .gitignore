@@ -1,0 +1,103 @@
+# -----------------------------------
+# 🔧 General
+# -----------------------------------
+*.log
+*.pid
+*.seed
+*.pid.lock
+*.env
+.env.*
+!.env.example
+
+# -----------------------------------
+# 📦 PyInstaller
+# -----------------------------------
+build/
+dist/
+*.spec
+
+# -----------------------------------
+# 🐍 Python / Flask backend
+# -----------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.pkl
+*.h5
+instance/
+*.egg-info/
+*.egg
+.env
+venv/
+env/
+.venv/
+ENV/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# -----------------------------------
+# 🧱 Node.js / React / Vite frontend
+# -----------------------------------
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+*.local
+*.tsbuildinfo
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# -----------------------------------
+# ⚡ Electron
+# -----------------------------------
+flask-server/
+dist/
+out/
+release/
+*.asar
+*.orig
+
+# -----------------------------------
+# 🐳 Docker
+# -----------------------------------
+*.sock
+docker-compose.override.yml
+
+# -----------------------------------
+# 🧪 Test artifacts
+# -----------------------------------
+coverage/
+.nyc_output/
+junit.xml
+test-results/
+
+# -----------------------------------
+# 🧠 IDE / Editor
+# -----------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+
+# -----------------------------------
+# ⚠️ Optional: OS specific
+# -----------------------------------
+# Windows
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.AppleDouble
+.LSOverride

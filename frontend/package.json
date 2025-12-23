@@ -1,0 +1,40 @@
+{
+    "name": "spine-segmentation-app",
+    "private": true,
+    "version": "0.0.0",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "lint": "eslint .",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@emotion/react": "^11.14.0",
+        "@emotion/styled": "^11.14.0",
+        "@headlessui/react": "^2.2.4",
+        "@heroicons/react": "^2.2.0",
+        "@mui/material": "^7.1.2",
+        "framer-motion": "^12.19.1",
+        "prop-types": "^15.8.1",
+        "react": "^19.0.0",
+        "react-dom": "^19.0.0",
+        "react-router-dom": "^7.6.2",
+        "tiff.js": "^1.0.0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.22.0",
+        "@types/react": "^19.0.10",
+        "@types/react-dom": "^19.0.4",
+        "@vitejs/plugin-react": "^4.5.0",
+        "autoprefixer": "^10.4.21",
+        "concurrently": "^9.1.2",
+        "eslint": "^9.22.0",
+        "eslint-plugin-react-hooks": "^5.2.0",
+        "eslint-plugin-react-refresh": "^0.4.19",
+        "globals": "^16.0.0",
+        "postcss": "^8.5.4",
+        "tailwindcss": "^3.4.17",
+        "vite": "^6.3.1",
+        "wait-on": "^8.0.3"
+    }
+}

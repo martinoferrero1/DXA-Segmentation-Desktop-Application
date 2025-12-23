@@ -1,0 +1,16 @@
+{
+  "epochs": 500,
+  "prob_dropout": 0.2,
+  "use_scheduler": "no",
+  "max_lr": 0.1,
+  "batch_size": 4,
+  "optimiser": "adam",
+  "loss": "bce_logits",
+  "input_division": "cropped",
+  "input_shape": 256,
+  "initial_filters": 32,
+  "model_type": "general",
+  "masks_pos_processing": "yes",
+  "upsampling_type": "bicubic_upsampling",
+  "tranformations": "brightness/flip (inline)"
+}
